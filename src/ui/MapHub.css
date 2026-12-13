@@ -393,6 +393,10 @@
     flex-flow: row;
     overflow-x: auto;
     scrollbar-width: none;
+    /* The row scrolls: fade the trailing edge so a cut control reads as "more this way". */
+    padding-right: 24px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
   }
   .drawer-bar > * {
     flex: none;

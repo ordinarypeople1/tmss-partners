@@ -282,6 +282,8 @@
   .league .league-table tr[data-me="true"] td,
   .league .league-table tr[data-me="true"] td:first-child {
     min-width: 0;
+    /* The shared table cell cap (240px) let the meter share the first line and squeezed the name to "N…". */
+    max-width: none;
     padding: 0;
     border: 0;
     background: none;

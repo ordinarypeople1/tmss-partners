@@ -1308,6 +1308,10 @@ th,
     flex: 1 1 0;
     min-width: 0;
     scrollbar-width: none;
+    /* The row scrolls: fade the trailing edge so a cut chip reads as "more this way". */
+    padding-right: 24px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
   }
   .chip {
     flex: none;
@@ -1392,7 +1396,8 @@ th,
     border: 0;
     background: none;
     color: var(--side-muted);
-    font-size: 0.75rem;
+    /* 12px: set in the Blipo tuner on a 390px phone frame (was 10.5px). */
+    font-size: 12px;
     cursor: pointer;
   }
   .tabbar button[aria-current="page"] {
