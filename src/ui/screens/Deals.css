@@ -158,6 +158,13 @@
   flex: 1;
   min-width: 0;
 }
+/* A company name gets two lines before it is cut ("Thistledown Freeze…"). */
+.deals-card-name b.clip {
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
 .deals-card-name small {
   color: var(--muted);
   font-size: 0.76rem;

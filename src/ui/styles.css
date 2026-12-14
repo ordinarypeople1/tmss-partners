@@ -490,6 +490,19 @@ th,
 .fund-strip .meter {
   width: 190px;
 }
+/* On a 1440px desktop the clock, chips and fund strip came to 80px more than the row, so the fund
+   strip wrapped to a line of its own. Tighter chips and a shorter meter keep it to one row. */
+@media (max-width: 1560px) {
+  .topbar {
+    column-gap: 12px;
+  }
+  .chip {
+    padding: 0 8px;
+  }
+  .fund-strip .meter {
+    width: 130px;
+  }
+}
 
 .screen {
   position: relative;

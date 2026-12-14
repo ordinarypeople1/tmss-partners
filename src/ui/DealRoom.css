@@ -2,7 +2,8 @@
 
 .dr-steps {
   display: grid;
-  grid-auto-columns: 1fr;
+  /* Each step is at least as wide as its label, so a long one no longer drops under its number. */
+  grid-auto-columns: minmax(max-content, 1fr);
   grid-auto-flow: column;
   gap: 4px;
 }

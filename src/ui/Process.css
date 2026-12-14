@@ -135,6 +135,16 @@
 .bank-head strong {
   flex: 1;
 }
+/* An adviser's name gets two lines before it is cut ("Stonebridge Se…"). */
+.bank-head strong.clip {
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.bank-head {
+  align-items: flex-start;
+}
 .bank-focus {
   display: grid;
   flex: none;

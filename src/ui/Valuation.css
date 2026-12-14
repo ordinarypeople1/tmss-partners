@@ -19,6 +19,11 @@
 .valuation-note {
   font-size: 0.8rem;
 }
+/* The equity range is the widest of the three figures: it takes the spare width and stays on one line. */
+.valuation .grid.cols-3 {
+  grid-template-columns: auto auto minmax(max-content, 1fr);
+  column-gap: 18px;
+}
 .valuation-options {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
